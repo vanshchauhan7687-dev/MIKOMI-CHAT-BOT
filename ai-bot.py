@@ -6,8 +6,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-DISCORD_TOKEN = os.environ["MTU4Mzc0NzkwNjUzODU2OTgxMA.GJIRFq.-Gxu7dLm5ap37EZwSoAWLdB3-eD-sCDrcSdmqU"]
-ANTHROPIC_API_KEY = ["os.environaf22347bc78e84fb572c2fd5041d8da2ebfbb42a886eef3b277ec41e429e0f7b"]
+DISCORD_TOKEN = os.environ["DISCORD_TOKEN"]
+ANTHROPIC_API_KEY = os.environ["ANTHROPIC_API_KEY"]
 MODEL = os.getenv("MODEL", "claude-haiku-5-5")
 
 FLIRT_REPLY = "Mikomi aur Vansh ke bina mere sath aisa koi nahi kar sakta 😌"
@@ -95,4 +95,4 @@ async def on_message(message: discord.Message):
     await message.reply(reply[:1900])
 
 
-client.run(MTU4Mzc0NzkwNjUzODU2OTgxMA.GJIRFq.-Gxu7dLm5ap37EZwSoAWLdB3-eD-sCDrcSdmqU)
+client.run(DISCORD_TOKEN)
